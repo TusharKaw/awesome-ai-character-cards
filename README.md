@@ -187,6 +187,12 @@ When choosing a parser, check:
 - TypeScript/Python support;
 - unknown-field preservation.
 
+### ouba-card-lint
+
+https://github.com/ouba-studio/ouba-card-lint
+
+Zero-dependency MIT parser, validator, token-bloat auditor, and lossless PNG chunk debloater supporting Tavern Card V1, Character Card V2, and CCv3 JSON/PNG cards (`validateCard`, `debloatCard`), plus a browser sandbox at https://ouba-studio.github.io/ouba-card-lint/.
+
 ---
 
 # Character Card Editors
@@ -313,6 +319,12 @@ https://docs.sillytavern.app/usage/core-concepts/worldinfo/
 A practical implementation of dynamically injecting world and lore information into character conversations.
 
 Useful for developers implementing keyword-triggered or similarity-based lore retrieval.
+
+## ouba-lorebook-trace
+
+https://github.com/ouba-studio/ouba-lorebook-trace
+
+Zero-dependency MIT recursive lorebook simulator for SillyTavern World Info, NovelAI Lorebooks, and AI Dungeon Story Cards (`selectiveLogic` 0–3, recursion depth, token budget drops), with interactive browser debugger at https://ouba-studio.github.io/ouba-lorebook-trace/.
 
 ---
 
